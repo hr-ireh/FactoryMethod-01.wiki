@@ -1,2 +1,4 @@
-Welcome to the FactoryMethod-01 wiki!
+سلام
+برای مشاهده توضیحاتی در خصوص الگوی طراحی به [وبلاگ من ](http://ireh-hr.blog.ir) مراجعه کنید.
+خوشحال میشم اگر نظر و سوالی هست در وبلاگ بنویسید.
 http://ireh-hr.blog.ir/post/الگوی-طراحی-Factory-Method
